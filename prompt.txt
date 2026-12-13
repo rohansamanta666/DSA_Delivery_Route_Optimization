@@ -1,0 +1,15 @@
+Add a simple Java Swing interface to my existing Delivery Route Optimization project for my college viva. Keep the existing console program runnable and use the same Java Bitmask DP solver for both interfaces.
+
+Create one window titled "Delivery Route Optimization" with:
+
+- An editable distance matrix. Label the depot as 0 and the delivery points as 1, 2, and so on.
+- A "Load Demo" button that fills in the asymmetric example from my case study report.
+- An "Optimize Route" button that runs the actual solver on the current matrix.
+- A result panel that prominently shows the minimum tour cost and the route, for example `0 → 1 → 2 → 0`. Show the cost of each leg, including the return to the depot.
+- A small "DP Walkthrough" table showing the selected route's binary mask, last stop, and accumulated cost at each step. Show the return-to-depot cost below the table.
+
+Make the window easy to read when projected. Use large result text, clear labels, and a scrollable matrix. Show a clear error if any input cell is invalid.
+
+Use standard Java Swing. If needed, extract the solver into a shared class so the console and the UI use one implementation. Add short compile and launch instructions to the README.
+
+Compile both entry points and verify the demo. It should show a minimum cost of 11 and route 0 → 1 → 2 → 0, with leg costs 5, 2, and 4. Also check the depot-only case. Finish by giving me the exact command to open the UI.
